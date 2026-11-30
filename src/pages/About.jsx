@@ -1,6 +1,8 @@
 function About() {
     return(
-        <h1>Temporary about page</h1>
+        <div>
+            <h1 className="text-4xl">Temporary about page</h1>
+        </div>
     );
 }
 
