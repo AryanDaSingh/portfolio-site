@@ -4,7 +4,7 @@ import styles from "./Navbar.module.css";
 
 function Navbar() {
     return (
-        <nav className="flex flex-col gap-4 p-8 w-1/4 border-r">
+        <nav className="flex flex-col gap-4 p-8 w-1/6 border-r">
             <NavLink className={styles.NavLink} to="/" end>
                 <House />
                 Home

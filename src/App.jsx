@@ -8,7 +8,7 @@ function App() {
     <div className="flex min-h-screen">
       <Navbar />
 
-      <main className="w-3/4 p-8">
+      <main className="w-5/6 p-8">
         <Routes>
           <Route path="/" element={<Home />} />
           <Route path="/about" element={<About />} />
