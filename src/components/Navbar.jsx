@@ -1,6 +1,7 @@
 import { House, Info } from "lucide-react";
 import { NavLink } from "react-router";
 import styles from "./Navbar.module.css";
+import ThemeToggle from "./ThemeToggle";
 
 function Navbar() {
     return (
@@ -15,6 +16,7 @@ function Navbar() {
                     <Info />
                     About
                 </NavLink>
+                <ThemeToggle />
             </div>
         </nav>
     );

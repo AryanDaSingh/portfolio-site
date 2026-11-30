@@ -5,7 +5,7 @@ import About from "./pages/About";
 
 function App() {
   return(
-    <div className="flex min-h-screen">
+    <div className="flex min-h-screen text-gray-800 dark:text-gray-200 bg-gray-50 dark:bg-gray-900">
       <Navbar />
 
       <main className="w-5/6 p-8">
