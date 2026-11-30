@@ -4,15 +4,18 @@ import styles from "./Navbar.module.css";
 
 function Navbar() {
     return (
-        <nav className="flex flex-col gap-4 p-8 w-1/6 border-r">
-            <NavLink className={styles.NavLink} to="/" end>
-                <House />
-                Home
-            </NavLink>
-            <NavLink className={styles.NavLink} to="/about">
-                <Info />
-                About
-            </NavLink>
+        <nav className="flex flex-col p-8 w-1/6 border-r">
+            <NavLink className="pb-8 text-3xl" to="/">PLACEHOLDER</NavLink>
+            <div className="flex flex-col gap-4">
+                <NavLink className={styles.NavLink} to="/" end>
+                    <House />
+                    Home
+                </NavLink>
+                <NavLink className={styles.NavLink} to="/about">
+                    <Info />
+                    About
+                </NavLink>
+            </div>
         </nav>
     );
 }
