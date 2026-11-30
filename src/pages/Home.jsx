@@ -1,6 +1,8 @@
 function Home() {
     return (
-        <h1>Temporary home page</h1>
+        <div>
+            <h1 className="text-4xl">Temporary home page</h1>
+        </div>
     );
 }
 
