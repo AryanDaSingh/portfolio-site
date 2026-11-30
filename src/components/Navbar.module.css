@@ -1,0 +1,5 @@
+@reference "../index.css";
+
+.NavLink {
+    @apply flex gap-2 text-2xl;
+}
